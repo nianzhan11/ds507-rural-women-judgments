@@ -60,17 +60,6 @@ What each script does:
 | `compare_detemplate.py` | Compares the results before and after removing those templates |
 | `province_criteria.py` | Counts which legal criteria each province's judgments mention |
 
-## Main results
-
-- TF-IDF + K-means finds 12 clear types of reasoning that match known legal tests
-  (`fig_kmeans_by_province`).
-- Provinces reason differently. For example, 74% of Guizhou judgments are about taking back
-  contracted land, and Hunan and Jiangxi courts often discuss the limits of village self-government
-  (`fig_province_criteria`).
-- 26.9% of the reasoning text is court-specific template wording. On the original text, the BGE
-  models group judgments by court more than TF-IDF does. After the templates are removed, they group
-  them by court less (`fig_model_comparison`, `detemplate_comparison.csv`).
-
 ## Folders
 
 ```
