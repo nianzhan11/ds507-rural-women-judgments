@@ -1,0 +1,14 @@
+pandas>=2.0
+numpy
+openpyxl
+pyarrow
+python-docx
+matplotlib
+scikit-learn
+jieba
+sentence-transformers
+transformers
+torch
+bertopic
+umap-learn
+hdbscan
