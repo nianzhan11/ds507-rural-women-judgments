@@ -1,7 +1,7 @@
 """Build a single case-level metadata table from the raw search-record spreadsheets.
 
 Each folder under data/raw/judgments/ holds N judgment .docx files named
-``<序号>_<案件名称>.docx`` plus one ``夏天Alpha案例库检索记录表*.xlsx`` whose
+``<序号>_<案件名称>.docx`` plus one ``Alpha案例库检索记录表*.xlsx`` whose
 rows (keyed by 序号) carry structured fields for those documents.
 
 Output: data/processed/cases_metadata.csv (UTF-8 with BOM, opens in Excel)
